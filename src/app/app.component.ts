@@ -1,4 +1,6 @@
 import { Component } from '@angular/core';
+import { students } from './model/pipe';
+import { Istudent } from './const/pipe.interface';
 
 @Component({
   selector: 'app-root',
@@ -7,4 +9,6 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'basic-pipe';
+
+  studentsArr: Istudent[]= students
 }
