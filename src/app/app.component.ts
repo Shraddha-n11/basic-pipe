@@ -8,7 +8,7 @@ import { Istudent } from './const/pipe.interface';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'basic-pipe';
+  title = 'This is a simple Angular application demonstrating the use of pipes for data transformation.';
 
   studentsArr: Istudent[]= students
 }
